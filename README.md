@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Mandeep</h1>
-<h3 align="center">Senior Frontend Engineer building logistics software at FreightFox 🚚</h3>
+<h3 align="center">Senior Frontend Engineer · UI Architecture · Design Systems</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=520&lines=UI+architecture+%26+design+systems;React+%2B+TypeScript+at+scale;Turning+complex+workflows+into+clean+UIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=560&lines=Frontend+architecture+that+scales;React+%2B+TypeScript+specialist;Design+systems+%26+reusable+UI;Fast%2C+accessible%2C+maintainable+UIs" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,24 +13,33 @@
 
 ### 🧑‍💻 About me
 
-- 🔭 Senior Frontend Engineer at **FreightFox**, a B2B logistics / Transport Management System (TMS) platform
-- 🏗️ I work on **UI architecture**, design systems, and complex workflow screens (invoicing, contracting, vendor management)
-- 📈 I lead frontend processes, docs, and sprint/OKR tracking for the FE team
-- 🌱 Side projects: data pipelines and market tooling in **Python**
-- 💬 Ask me about **React, TypeScript, frontend architecture, and design systems**
+Senior Frontend Engineer at **FreightFox**, specialising in building large, data-heavy B2B web applications that stay fast and easy to maintain as they grow.
+
+### 🎯 Areas of expertise
+
+- 🏗️ **Frontend architecture** — scalable app structure, module boundaries, code-splitting, and maintainable patterns for large codebases
+- 🎨 **Design systems** — reusable component libraries, theming, design tokens, and close collaboration with design
+- ⚛️ **React & TypeScript** — advanced hooks, type-safe APIs, performance tuning, and clean component design
+- 📋 **Complex enterprise UIs** — data grids, multi-step forms, workflows, dashboards, and role-based screens
+- ⚡ **Performance & quality** — rendering optimisation, bundle size, accessibility, testing, and code reviews
+- 👥 **Engineering leadership** — frontend standards, documentation, mentoring, and sprint/OKR planning
 
 ### 🛠️ Tech stack
 
+**Core**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,nextjs,redux,nodejs,python,git,github,figma,vscode&perline=7" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,nextjs&perline=10" alt="core" />
 </p>
 
-### 📌 Featured projects
+**State, styling & tooling**
+<p>
+  <img src="https://skillicons.dev/icons?i=redux,tailwind,sass,vite,webpack,jest,nodejs&perline=10" alt="tooling" />
+</p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**FlowLine**](https://github.com/mandeepait/FlowLine) | Workflow / pipeline tooling | Python |
-| [**js_projects**](https://github.com/mandeepait/js_projects) | A collection of JavaScript experiments and mini-projects | JavaScript |
+**Also work with**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,figma,vscode&perline=10" alt="other" />
+</p>
 
 ### 📊 GitHub stats
 
