@@ -41,21 +41,6 @@ Senior Frontend Engineer at **FreightFox**, specialising in building large, data
   <img src="https://skillicons.dev/icons?i=python,git,github,figma,vscode&perline=10" alt="other" />
 </p>
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mandeepait&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mandeepait&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mandeepait&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mandeepait&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
 ---
 
 <p align="center"><i>⭐ Thanks for stopping by!</i></p>
