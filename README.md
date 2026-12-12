@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mandeep</h1>
-<h3 align="center">Senior Frontend Engineer · UI Architecture · Design Systems</h3>
+<h3 align="center">Lead Frontend Engineer · UI Architecture · Design Systems</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=560&lines=Frontend+architecture+that+scales;React+%2B+TypeScript+specialist;Design+systems+%26+reusable+UI;Fast%2C+accessible%2C+maintainable+UIs" alt="Typing SVG" />
